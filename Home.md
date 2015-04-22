@@ -1,6 +1,6 @@
 # cuTeDriver Wiki
 
-This Wiki page is under creation. cuTeDriver is a TDriver fork. 
+cuTeDriver is a TDriver fork. This Wiki page is under creation.
 
 ***
 
