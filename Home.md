@@ -8,12 +8,48 @@ Once completed, this page will initially contain a barebones documentation and o
 
 ***
 
-# The cuTeDriver components
+## The cuTeDriver components
 
-## agent_qt
+### agent_qt
 
-Description:
+Device: SUT (optional on Host)
+Requirements: Qt 5.x
 Tested Platforms: Linux, Windows
 Tested Qt versions: Qt 5.2-5.4
+Description:
 
 ...
+
+### driver
+
+Device: Host
+Requirements: Qt 5.x, Ruby 1.9.X->
+Tested Platforms: Linux (gem compiles and installs fine on Windows, not tested due to visualizer issues)
+Tested Qt versions: Qt 5.2-5.4
+Tested Ruby versions: 1.9.1, 2.1.6
+Description:
+
+...
+
+### sut_qt
+
+Device: Host
+Requirements: Qt 5.x, Ruby 1.9.X->, driver
+Tested Platforms: Linux (gem compiles and installs fine on Windows, not tested due to visualizer issues)
+Tested Qt versions: Qt 5.2-5.4
+Tested Ruby versions: 1.9.1, 2.1.6
+Description:
+
+...
+
+### visualizer
+
+### sut_qt
+
+Device: Host
+Requirements: Qt 5.x, Ruby 1.9.X->, driver, sut_qt
+Tested Platforms: Linux (interface issues on Windows)
+Tested Qt versions: Qt 5.2-5.4
+Tested Ruby versions: 1.9.1, 2.1.6
+Description:
+
