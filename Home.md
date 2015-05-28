@@ -14,7 +14,7 @@ Once completed, this page will initially contain a barebones documentation and o
 
 * Device: SUT (optional on Host)
 * Requirements: Qt 5.x
-* Tested Platforms: Linux, Windows
+* Tested Platforms: Linux (Wayland & X11), Windows
 * Tested Qt versions: Qt 5.2-5.4
 * Description:
 
