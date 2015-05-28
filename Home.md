@@ -18,6 +18,9 @@ Once completed, this page will initially contain a barebones documentation and o
 * Tested Qt versions: Qt 5.2-5.4
 * Description:
 
+qmake CONFIG+=no_mobility (CONFIG+=no_webkit CONFIG+=wayland)
+make
+sudo make install
 ...
 
 ### driver
