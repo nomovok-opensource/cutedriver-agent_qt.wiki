@@ -16,12 +16,9 @@ Once completed, this page will initially contain a barebones documentation and o
 * Requirements: Qt 5.x (+ some additional packages depending on distro and Wayland/X11, see .spec files for hints)
 * Tested Platforms: Linux (Wayland & X11), Windows 7
 * Tested Qt versions: Qt 5.2-5.4
-* Description:
+* Description: agent_qt is the 
 
-qmake CONFIG+=no_mobility (CONFIG+=no_webkit CONFIG+=wayland)
-make
-sudo make install
-...
+[[Setting up and running agent_qt.|Setup: agent_qt]]
 
 ### driver
 
