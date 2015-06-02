@@ -9,9 +9,9 @@ General Requirements:
 1. Clone repository: https://github.com/nomovok-opensource/cutedriver-agent_qt
 2. In folder run:
 
-`qmake CONFIG+=no_mobility`
-`make`
-`sudo make install`
+`qmake CONFIG+=no_mobility
+make
+sudo make install`
 
 Running and testing: Run executable qttas_ui for graphical frontend. Start server via UI and check that plugins and traversers load correctly. If you want logs, you need to create the folder /logs/testability/. Logs will be created there when running.
 
