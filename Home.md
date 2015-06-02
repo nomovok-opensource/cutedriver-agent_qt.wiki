@@ -12,7 +12,7 @@ Once completed, this page will initially contain a barebones documentation and o
 
 cuTeDriver is a TDriver fork. 
 
-TDriver is a framework for remote execution, automatic testing, regression testing and even automated performance measurement for any Qt-based application.
+TDriver is a framework for remote execution, automatic testing, regression testing and even automated performance measurement for **any** Qt-based application.
 
 A full cuTeDriver/TDriver setup consists of the following:
 * **SUT**, or system-under-testing. This can be a device or Virtual Machine, and is not limited to only Linux-based platforms, anything that runs Qt-based applications can be used.
@@ -21,7 +21,7 @@ A full cuTeDriver/TDriver setup consists of the following:
 
 ![TDriver Architecture.](https://github.com/nomovok-opensource/cutedriver-agent_qt/blob/master/wiki-elements/tdriver_architecture.jpg?raw=true)
 
-Applications can be remotely controlled either via the Visualizer application, or through using Ruby-based scripts. 
+Applications can be remotely controlled either via Ruby-based scripts, or by using the Visualizer application. 
 
 ## The cuTeDriver components
 
@@ -31,7 +31,11 @@ Applications can be remotely controlled either via the Visualizer application, o
 * Requirements: Qt 5.x (+ some additional packages depending on distro and Wayland/X11, see .spec files for hints)
 * Tested Platforms: Linux (Wayland & X11), Windows (7/8)
 * Tested Qt versions: Qt 5.2-5.4
-* Description: agent_qt is the 
+* Description: 
+
+**agent_qt** is the only SUT-side component required for cuTeDriver, and if you are working with a mobile device, the only component that needs to be set up on the actual target. Once agent_qt has been successfully setup, it can be used to start the qttasserver, either via the UI application (qttas_ui) or directly from command-line. 
+
+After the server is started, tested Qt/QML applications (started with the `-testability` flag) will then register with it. The qttasserver then handles communication between SUT and Host (via TCP/IP connection which needs to exist between the two), as well as controlling the application. A running qttasserver can also be used to start up applications from the Host-end on SUT.
 
 [[Setting up and running agent_qt.|Setup: agent_qt]]
 
@@ -67,4 +71,3 @@ Applications can be remotely controlled either via the Visualizer application, o
 * Tested Qt versions: Qt 5.2-5.4
 * Tested Ruby versions: 1.9.1, 2.1.6
 * Description:
-
