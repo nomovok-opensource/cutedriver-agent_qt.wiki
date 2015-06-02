@@ -8,6 +8,21 @@ Once completed, this page will initially contain a barebones documentation and o
 
 ***
 
+## Overview
+
+cuTeDriver is a TDriver fork. 
+
+TDriver is a framework for remote execution, automatic testing, regression testing and even automated performance measurement for any Qt-based application.
+
+A full cuTeDriver/TDriver setup consists of the following:
+* **SUT**, or system-under-testing. This can be a device or Virtual Machine, and is not limited to only Linux-based platforms, anything that runs Qt-based applications can be used.
+* A **Host**, which can be used to run automated testing runs or remote execution on the SUT.
+* **TCP/IP Connection** between Host and SUT, through which the two platforms communicate with each other.
+
+![TDriver Architecture.](https://github.com/nomovok-opensource/cutedriver-agent_qt/blob/master/wiki-elements/tdriver_architecture.jpg?raw=true)
+
+Applications can be remotely controlled either via the Visualizer application, or through using Ruby-based scripts. 
+
 ## The cuTeDriver components
 
 ### agent_qt
