@@ -25,6 +25,8 @@ Packages that may be required (not comprehensive):
 * Qt dev headers
 * X11: x11,xext,xi,xtst
 
+NOTE: DEB and RPM packagings may be outdated, but should be easy to fix. RPM packaging for X11 is in qttas-server.spec.
+
 ## Linux (Wayland)
 
 1. Clone repository: https://github.com/nomovok-opensource/cutedriver-agent_qt
@@ -45,12 +47,14 @@ Possible configuration options to use with qmake (not comprehensive):
 Packages that may be required (not comprehensive):
 * Qt dev headers
 
+NOTE: Existing DEB packaging is for X11 not Wayland, so will need adapting. RPM for Wayland is in qttas-server_skytree.spec.
+
 ## Windows
 
 1. Clone repository: https://github.com/nomovok-opensource/cutedriver-agent_qt
 2. In folder run:  
 `qmake CONFIG+=no_mobility`   
-`make` (depending on your compiler may be mingw32-make.exe, nmake...)
+`make` (depending on your compiler may be mingw32-make.exe, nmake...)   
 `make install` (again, depending on your compiler may be mingw32-make.exe, nmake...)
 
 **Running and testing:** Installation creates `/qttas/` folder on the root of the compilation drive. The binary for `qttas_ui` is at `/qttas/bin/qttas_ui.exe`. Run the executable `qttas_ui.exe` for graphical frontend. Start server via UI and check that plugins and traversers load correctly. If you want logs, you need to create the folder /logs/testability/ on the drive where qttas_ui is being run. Logs will be created there when running.
