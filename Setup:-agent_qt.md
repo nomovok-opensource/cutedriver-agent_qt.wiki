@@ -15,9 +15,9 @@ General Requirements:
 Running and testing: Run executable qttas_ui for graphical frontend. Start server via UI and check that plugins and traversers load correctly. If you want logs, you need to create the folder /logs/testability/. Logs will be created there when running.
 
 Possible configuration options to use with qmake (not comprehensive):
-* CONFIG+=no_webkit (if you have Qt without WebKit, or do not want to build WebKit support)
-* CONFIG+=RELEASE (for agent_qt built as a release)
-* CONFIG+=DEVEL (for agent_qt built as a devel)
+* `CONFIG+=no_webkit` (if you have Qt without WebKit, or do not want to build WebKit support)
+* `CONFIG+=RELEASE` (for agent_qt built as a release)
+* `CONFIG+=DEVEL` (for agent_qt built as a devel)
 
 Packages that may be required (not comprehensive):
 * Qt dev headers
