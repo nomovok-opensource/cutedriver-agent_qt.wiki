@@ -14,7 +14,7 @@ Once completed, this page will initially contain a barebones documentation and o
 
 * Device: SUT (optional on Host)
 * Requirements: Qt 5.x (+ some additional packages depending on distro and Wayland/X11, see .spec files for hints)
-* Tested Platforms: Linux (Wayland & X11), Windows 7
+* Tested Platforms: Linux (Wayland & X11), Windows (7/8)
 * Tested Qt versions: Qt 5.2-5.4
 * Description: agent_qt is the 
 
