@@ -1,1 +1,1 @@
-# Setting up and running agent_qt
+# Setting up and running sut_qt and driver
