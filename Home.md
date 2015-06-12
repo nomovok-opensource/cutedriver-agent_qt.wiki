@@ -50,6 +50,8 @@ After the server is started, tested Qt/QML applications (started with the `-test
 
 ...
 
+[[Setting up and running driver and sut_qt.|Setup: driver and sut_qt]]
+
 ### sut_qt
 
 * Device: Host
@@ -59,7 +61,7 @@ After the server is started, tested Qt/QML applications (started with the `-test
 * Tested Ruby versions: 1.9.1, 2.1.6
 * Description:
 
-...
+[[Setting up and running driver and sut_qt.|Setup: driver and sut_qt]]
 
 ### visualizer
 
@@ -71,3 +73,5 @@ After the server is started, tested Qt/QML applications (started with the `-test
 * Tested Qt versions: Qt 5.2-5.4
 * Tested Ruby versions: 1.9.1, 2.1.6
 * Description:
+
+[[Setting up and running visualizer.|Setup: visualizer]]
