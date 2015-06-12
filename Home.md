@@ -48,7 +48,7 @@ After the server is started, tested Qt/QML applications (started with the `-test
 * Tested Ruby versions: 1.9.1, 2.1.6
 * Description:
 
-...
+cutedriver-driver is the portion of cutedriver, which does the actual remote control and running of scripts, and communicates via TCP/IP with qttasserver on the target device. For running automated tests via scripts, your host needs both the driver and sut_qt ruby gems. 
 
 [[Setting up and running driver and sut_qt.|Setup: driver and sut_qt]]
 
@@ -60,6 +60,8 @@ After the server is started, tested Qt/QML applications (started with the `-test
 * Tested Qt versions: Qt 5.2-5.4
 * Tested Ruby versions: 1.9.1, 2.1.6
 * Description:
+
+sut_qt is the second ruby gem required for remote execution of testing scripts, and contains the SUT related info, as well as a default SUT implementation on the host device itself. 
 
 [[Setting up and running driver and sut_qt.|Setup: driver and sut_qt]]
 
@@ -73,5 +75,7 @@ After the server is started, tested Qt/QML applications (started with the `-test
 * Tested Qt versions: Qt 5.2-5.4
 * Tested Ruby versions: 1.9.1, 2.1.6
 * Description:
+
+Visualizer is the graphical Qt frontend for cuTeDriver, which allows remote testing of the UI directly throuh a screenshot preview, viewing of the UI element structure as well as running of Ruby scripts and commands. 
 
 [[Setting up and running visualizer.|Setup: visualizer]]
