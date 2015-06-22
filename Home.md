@@ -28,7 +28,7 @@ Applications can be remotely controlled either via Ruby-based scripts, or by usi
 ### agent_qt
 
 * Device: SUT (optional on Host)
-* Requirements: Qt 5.x (+ some additional packages depending on distro and Wayland/X11, see .spec files for hints)
+* Requirements: Qt 5.x (+ some additional packages on Linux depending on distro and Wayland/X11, see .spec files for hints)
 * Tested Platforms: Linux (Wayland & X11), Windows (7/8)
 * Tested Qt versions: Qt 5.2-5.4
 * Description: 
