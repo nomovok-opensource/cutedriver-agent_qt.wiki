@@ -69,8 +69,7 @@ NOTE: A working Qt setup with a correctly configured command line environment (o
 ## OS X/Mac 
 
 1. Clone repository: https://github.com/nomovok-opensource/cutedriver-agent_qt
-2. Edit tascore/corelib/corelib.pri and move "LIBS += -lrt" line under the above else-else structure.
-3. In folder run:
+2. In folder run:
 `qmake CONFIG+=no_mobility`   
 `make`   
 `sudo make install`
