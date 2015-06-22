@@ -66,7 +66,9 @@ Possible configuration options to use with qmake (not comprehensive):
 
 NOTE: A working Qt setup with a correctly configured command line environment (or a suitably setup Qt Creator, which makes install builds) needs to be available.
 
-## Windows
+## OS X/Mac 
 
 1. Clone repository: https://github.com/nomovok-opensource/cutedriver-agent_qt
 2. In folder run:
+
+**Running and testing:**
