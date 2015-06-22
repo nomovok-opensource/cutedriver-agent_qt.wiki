@@ -79,3 +79,8 @@ sut_qt is the second ruby gem required for remote execution of testing scripts, 
 Visualizer is the graphical Qt frontend for cuTeDriver, which allows remote testing of the UI directly throuh a screenshot preview, viewing of the UI element structure as well as running of Ruby scripts and commands. 
 
 [[Setting up and running visualizer.|Setup: visualizer]]
+
+## Current Known Issues
+
+* Host-setup on Windows suffers from issues
+* If your application uses QCommandLineParser, you will need to add an option for the -testability flag, with a suitable comment.
