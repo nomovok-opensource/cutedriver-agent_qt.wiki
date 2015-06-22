@@ -82,5 +82,5 @@ Visualizer is the graphical Qt frontend for cuTeDriver, which allows remote test
 
 ## Current Known Issues
 
-* Host-setup on Windows suffers from issues
+* Host-setup on Windows suffers from issues (contact for details).
 * If your application uses QCommandLineParser, you will need to add an option for the -testability flag, with a suitable comment.
