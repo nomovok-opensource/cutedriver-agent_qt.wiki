@@ -1,8 +1,8 @@
 # Setting up and running agent_qt
 
 General Requirements: 
-* Qt 5.4 environment with development headers
-* Ruby 1.9.1+ environment with development kit
+* Qt 5.4 development environment with development headers
+* Additional packages may be needed depending on platform (especially on Linux).
 
 ## Linux (X11)
 
