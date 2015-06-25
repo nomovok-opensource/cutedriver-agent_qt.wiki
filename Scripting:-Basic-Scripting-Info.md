@@ -9,7 +9,7 @@ NOTE: For API compatibility cuTeDriver has not changed the API namings from TDri
     require 'tdriver'
     
     ## Initialize SUT`
-    Remember to use correct SUT name, as defined for the SUT you want to test  `
+    ## Remember to use correct SUT name, as defined for the SUT you want to test  `
     sut = TDriver.sut(:SUT_NAME)`
 
 The first part includes the TDriver gems, while the second initializes the SUT. Note, that "SUT_NAME" corresponds to the name of the SUT you have specified in TDriver's XML file.
