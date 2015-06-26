@@ -76,6 +76,12 @@ Visualizer is the graphical Qt frontend for cuTeDriver, which allows remote test
 
 [[Setting up and running visualizer.|Setup: visualizer]]
 
+## Scripting
+
+See pages:   
+[[Basic Scripting Info|Scripting: Basic Scripting Info]]   
+[[Basic Scripting Info|Scripting: Naming Application Components]]   
+
 ## Current Known Issues
 
 * Host-setup on Windows suffers from issues (contact for details).
