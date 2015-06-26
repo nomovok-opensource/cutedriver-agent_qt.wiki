@@ -1,10 +1,6 @@
 # cuTeDriver Wiki
 
-cuTeDriver is a TDriver fork. This Wiki page is under creation.
-
-***
-
-Once completed, this page will initially contain a barebones documentation and overview for the different cuTeDriver components. 
+**cuTeDriver is a TDriver fork.** This Wiki page contains minimal information on the different cuTeDriver components, as well as their usage and installation.
 
 ***
 
