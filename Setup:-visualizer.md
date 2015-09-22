@@ -9,9 +9,8 @@ General Requirements:
 
 * Clone repository: https://github.com/nomovok-opensource/cutedriver-agent_qt
 * In folder run:
-
-    qmake
-    make
-    sudo make install
+     qmake 
+     make 
+     sudo make install
 
 Running and testing: Run executable cutedriver_visualizer. One option for testing is to have qttasserver (or server via qttas_ui) running and start two versions of cutedriver_visualizer, one with the -testability flag, and then use the other to remote control that one. 
