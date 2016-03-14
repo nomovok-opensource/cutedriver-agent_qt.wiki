@@ -7,7 +7,7 @@ General Requirements:
 
 ## Linux (X11 & Wayland)
 
-* Clone repository: https://github.com/nomovok-opensource/cutedriver-agent_qt
+* Clone repository: https://github.com/nomovok-opensource/cutedriver-visualizer
 * In folder run:
 
      qmake 
