@@ -84,6 +84,8 @@ See pages:
 
 ## Using Docker to run scripts
 
+Docker example file can be found from https://github.com/rferrazz/docker-cutedriver
+
 Lets suppose you have a functional test file called `test.rb` that you want to execute into your target device with IP `10.4.4.224` which is running `qttasserver`.
 
 In order to run the test you need to create your `parameters.xml` file indicating the ip address of the remote device.
