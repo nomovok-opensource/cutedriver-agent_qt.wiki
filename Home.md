@@ -106,7 +106,7 @@ Then you can run your test script with:
 docker run -t -i --rm -p 55535:55535 -v $(pwd)/parameters.xml:/etc/tdriver/tdriver_parameters.xml -v $(pwd)/test.rb:/root/test.rb rferrazz/cutedriver test.rb
 ```
 
-This section is courtesy of [rferrazz](https://github.com/rferrazz)
+This section is by courtesy of [rferrazz](https://github.com/rferrazz)
 
 ## Current Known Issues
 
