@@ -1,7 +1,6 @@
 # Setting up and running sut_qt and driver
 
 General Requirements:  
-* Qt 5.x development environment with development headers
 * Ruby 1.9.X-> development environment with development headers
 
 NOTES:
