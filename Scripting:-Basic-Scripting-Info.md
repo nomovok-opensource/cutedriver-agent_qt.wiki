@@ -32,6 +32,8 @@ Once an application is started, it is best to let it fully boot up before intera
     # Sleep for 4 seconds to wait for application to be fully loaded
     sleep(4)
 
+However, signal fixture can also be used to verify that application is fully operational after the application launch. Signal fixture can also be utilized to avoid any predetermined sleeps in any ui interactions as there are usually a set of signals emitted at the start, during and at the end of any ui action.
+
 ## Interacting with Elements
 
 ### Interacting based on object name
