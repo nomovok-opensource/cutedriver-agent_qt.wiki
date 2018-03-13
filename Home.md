@@ -63,8 +63,6 @@ sut_qt is the second ruby gem required for remote execution of testing scripts, 
 
 ### visualizer
 
-### sut_qt
-
 * Device: Host
 * Requirements: Qt 5.x, Ruby 1.9.X->, driver, sut_qt
 * Tested Platforms: Linux (interface issues on Windows)
